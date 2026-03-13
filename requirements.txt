@@ -1,0 +1,20 @@
+# Core AI
+anthropic>=0.25.0
+
+# Web research
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Infographics
+matplotlib>=3.8.0
+
+# HTML templating
+jinja2>=3.1.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# Image generation (Google Nano Banana 2)
+google-genai>=1.0.0
+
+# Gmail sending uses smtplib (Python built-in) — no extra packages needed
